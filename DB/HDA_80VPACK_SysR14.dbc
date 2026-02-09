@@ -1,0 +1,248 @@
+VERSION "created by canmatrix"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ BSA_Cell_MaxT_Copy_1 : 0|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ CAN_RX_ALL : 0|16@1+ (1,0) [0|1] "CT" Vector__XXX
+ SG_ CANRX_80VCT : 0|16@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CANRX_12VCT : 0|16@1+ (1,0) [0|1] "CT" Vector__XXX
+ SG_ CANRX_VCU : 0|16@1+ (1,0) [0|1] "CT" Vector__XXX
+ SG_ _12VCELL_0 : 0|16@1- (0.001,0) [0|1] "V" Vector__XXX
+ SG_ _12VCELL_1 : 0|16@1+ (0.001,0) [0|1] "V" Vector__XXX
+ SG_ _12VCELL_2 : 0|16@1+ (0.001,0) [0|1] "V" Vector__XXX
+ SG_ _12VCELL_3 : 0|16@1+ (0.001,0) [0|1] "V" Vector__XXX
+
+BO_ 965 HV_CT: 8 Vector__XXX
+ SG_ HV_CT_Infro : 32|7@1- (1,0) [0|0] "" Vector__XXX
+ SG_ HV_CT_ERR : 39|1@1+ (1,0) [0|0] "F" Vector__XXX
+ SG_ HV_CT_DATA : 0|32@1- (1,0) [0|4294967296] "D" Vector__XXX
+
+BO_ 1551 BAS16: 8 Vector__XXX
+ SG_ BMS_VCU_RxCount : 48|16@1+ (1,0) [0|200] "Cnt" Vector__XXX
+ SG_ BMS_CANRxCount : 0|16@1+ (1,0) [0|200] "Cnt" Vector__XXX
+ SG_ BMS_12VCT_RxCount : 32|16@1+ (1,0) [0|200] "Cnt" Vector__XXX
+ SG_ BMS_80VCT_RxCount : 16|16@1+ (1,0) [0|200] "Cnt" Vector__XXX
+
+BO_ 1536 BSA1: 8 Vector__XXX
+ SG_ BSA_SW_Ver : 0|8@1+ (1,0) [0|255] "SWVer" Vector__XXX
+ SG_ BSA_Type : 8|8@1+ (1,0) [0|255] "ty" Vector__XXX
+ SG_ BSA_Normal_Volt : 16|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ BSA_Capacity : 32|16@1+ (0.1,0) [0|6553.5] "Ah" Vector__XXX
+ SG_ BSA_Serial : 48|8@1+ (1,0) [0|255] "s" Vector__XXX
+ SG_ BSA_Parallel : 56|8@1+ (1,0) [0|255] "P" Vector__XXX
+
+BO_ 1537 BSA2: 8 Vector__XXX
+ SG_ BSA_Volt_Total : 0|16@1+ (0.1,0) [0|150] "type" Vector__XXX
+ SG_ BSA_Curr_Total : 16|16@1- (0.1,0) [-500|500] "A" Vector__XXX
+ SG_ BSA_SOC : 32|16@1+ (0.1,0) [0|100] "%" Vector__XXX
+ SG_ BSA_SOH : 48|16@1+ (0.1,0) [0|100] "%" Vector__XXX
+
+BO_ 1538 BSA3: 8 Vector__XXX
+ SG_ BSA_Ste : 0|3@1+ (1,0) [0|7] "F" Vector__XXX
+ SG_ BSA_Balance : 3|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Neg_Rly : 16|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Pos_Rly : 17|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_PreChar_Rly : 18|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Ah : 32|16@1- (0.1,0) [-100|-100] "%" Vector__XXX
+
+BO_ 1539 BSA4: 8 Vector__XXX
+ SG_ BSA_Wn_OC : 0|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_SOC_OV : 1|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_SOC_Un : 2|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_OV : 3|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_UV : 4|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_OT : 5|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_UT : 6|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_UnbalancePower : 7|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_UV : 8|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_OV : 9|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_UnbalV : 10|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_OT : 11|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_UT : 12|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Wn_Cell_UnbalT : 13|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_OC : 16|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_SOC_OV : 17|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_SOC_Un : 18|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_OV : 19|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_UV : 20|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_OT : 21|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_UT : 22|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_UnbalancePower : 23|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_OV : 24|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_UV : 25|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_UnbalV : 26|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_OT : 27|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_UT : 28|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Cell_UnbalT : 29|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Prtct_Rly_Err : 30|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ Bsa_PrtctCanTmOut : 31|1@1+ (1,0) [0|1] "F" Vector__XXX
+
+BO_ 1540 BSA5: 8 Vector__XXX
+ SG_ BSA_Charge_Cont_PL : 0|16@1+ (0.1,0) [0|20] "kW" Vector__XXX
+ SG_ BSA_Discharge_Cont_PL : 16|16@1+ (1,0) [0|20] "kW" Vector__XXX
+ SG_ BSA_Charge_Peak_PL : 32|16@1+ (1,0) [0|20] "kW" Vector__XXX
+ SG_ BSA_Discharge_Peak_PL : 48|16@1+ (1,0) [0|20] "kW" Vector__XXX
+
+BO_ 1541 BSA6: 8 Vector__XXX
+ SG_ BSA_Cell_MaxV : 0|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Cell_MinV : 16|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Cell_AVGV : 32|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Cell_DeviV : 48|16@1+ (1,0) [0|4.5] "mV" Vector__XXX
+
+BO_ 1542 BSA7: 8 Vector__XXX
+ SG_ BSA_Cell_MaxT : 0|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Cell_MinT : 16|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Cell_AVGT : 32|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Cell_DeviT : 48|16@1+ (0.1,0) [0|15] "deg" Vector__XXX
+
+BO_ 1543 BSA8: 8 Vector__XXX
+ SG_ BSA_Volt_Start_Total : 0|16@1+ (0.1,0) [0|20] "type" Vector__XXX
+ SG_ BSA_Curr_Start_Total : 16|16@1- (0.1,0) [-500|500] "A" Vector__XXX
+ SG_ BSA_SOC_Start : 32|16@1+ (0.1,0) [0|100] "%" Vector__XXX
+ SG_ BSA_SOH_Start : 48|16@1+ (0.1,0) [0|100] "%" Vector__XXX
+
+BO_ 1544 BSA9: 8 Vector__XXX
+ SG_ BSA_Start_Balance : 0|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Pos_Rly : 1|1@1+ (1,0) [0|1] "F" Vector__XXX
+
+BO_ 1545 BSA10: 8 Vector__XXX
+ SG_ BSA_Start_Wn_OC : 0|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_SOC_OV : 1|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_SOC_Un : 2|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_OV : 3|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_UV : 4|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_OT : 5|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_UT : 6|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_UnbalancePower : 7|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_OV : 8|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_UV : 9|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_UnbalV_Start : 10|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_OT_Start : 11|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_UT_Start : 12|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Wn_Cell_UnbalT_Start : 13|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_OC_Start : 16|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_SOC_OV_Start : 17|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_SOC_Un_Start : 18|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_OV_Start : 19|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_UV : 20|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_OT : 21|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_UT : 22|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_UnbalancePower : 23|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_OV : 24|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_UV : 25|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_UnbalV : 26|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_OT : 27|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_UT : 28|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Cell_UnbalT : 29|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ BSA_Start_Prtct_Rly_Err : 30|1@1+ (1,0) [0|1] "F" Vector__XXX
+
+BO_ 1546 BSA11: 8 Vector__XXX
+ SG_ BSA_Start_Cell_MaxV : 0|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Start_Cell_MinV : 16|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Start_Cell_AVGV : 32|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BSA_Start_Cell_DeviV : 48|16@1+ (1,0) [0|1000] "mV" Vector__XXX
+
+BO_ 1547 BSA12: 8 Vector__XXX
+ SG_ BSA_Start_Cell_MaxT : 0|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Start_Cell_MinT : 16|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Start_Cell_AVGT : 32|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BSA_Start_Cell_DeviT : 48|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+
+BO_ 1792 IFCU_BSA: 8 Vector__XXX
+ SG_ Ifcu_BSARun : 8|1@1+ (1,0) [0|1] "F" Vector__XXX
+ SG_ Ifcu_BSAReset : 9|1@1+ (1,0) [0|1] "F" Vector__XXX
+
+BO_ 1548 BAS13: 8 Vector__XXX
+ SG_ BMS_Cell_VloltNum2 : 48|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BMS_Cell_VloltNum1 : 32|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BMS_Cell_VloltNum : 16|16@1+ (0.001,0) [0|4.5] "V" Vector__XXX
+ SG_ BMS_CELLV_Num : 0|16@1+ (1,0) [0|30] "Num" Vector__XXX
+
+BO_ 1549 BAS14: 8 Vector__XXX
+ SG_ BMS_Cell_TempsNum2 : 48|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BMS_Cell_TempsNum1 : 32|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BMS_Cell_TempsNum : 16|16@1- (0.1,0) [-30|100] "deg" Vector__XXX
+ SG_ BMS_CELLT_Num : 0|16@1+ (1,0) [0|30] "Num" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+BA_DEF_ BO_  "Receivable" STRING ;
+BA_DEF_ BO_  "Sendable" STRING ;
+BA_DEF_ SG_  "DisplayDecimalPlaces" INT 0 65535;
+BA_DEF_ SG_  "HexadecimalOutput" STRING ;
+BA_DEF_ SG_  "LongName" STRING ;
+BA_DEF_  "Title" STRING ;
+BA_DEF_DEF_  "Receivable" "";
+BA_DEF_DEF_  "Sendable" "";
+BA_DEF_DEF_  "DisplayDecimalPlaces" 0;
+BA_DEF_DEF_  "HexadecimalOutput" "";
+BA_DEF_DEF_  "LongName" "";
+BA_DEF_DEF_  "Title" "canmatrix-Export";
+BA_ "Title" "canmatrix-Export";
+BA_ "Sendable" BO_ 1536 "False";
+BA_ "Receivable" BO_ 1536 "True";
+BA_ "Sendable" BO_ 1537 "False";
+BA_ "Receivable" BO_ 1537 "True";
+BA_ "Sendable" BO_ 1538 "True";
+BA_ "Receivable" BO_ 1538 "True";
+BA_ "Sendable" BO_ 1539 "True";
+BA_ "Receivable" BO_ 1539 "True";
+BA_ "Sendable" BO_ 1540 "True";
+BA_ "Receivable" BO_ 1540 "True";
+BA_ "Sendable" BO_ 1541 "True";
+BA_ "Receivable" BO_ 1541 "True";
+BA_ "Sendable" BO_ 1542 "True";
+BA_ "Receivable" BO_ 1542 "True";
+BA_ "Sendable" BO_ 1543 "True";
+BA_ "Receivable" BO_ 1543 "True";
+BA_ "Sendable" BO_ 1544 "True";
+BA_ "Receivable" BO_ 1544 "True";
+BA_ "Sendable" BO_ 1545 "True";
+BA_ "Receivable" BO_ 1545 "True";
+BA_ "Sendable" BO_ 1546 "True";
+BA_ "Receivable" BO_ 1546 "True";
+BA_ "Sendable" BO_ 1547 "True";
+BA_ "Receivable" BO_ 1547 "True";
+BA_ "Sendable" BO_ 1792 "True";
+BA_ "Receivable" BO_ 1792 "True";
+BA_ "Sendable" BO_ 1548 "True";
+BA_ "Receivable" BO_ 1548 "True";
+BA_ "Sendable" BO_ 1549 "False";
+BA_ "Receivable" BO_ 1549 "True";
+
